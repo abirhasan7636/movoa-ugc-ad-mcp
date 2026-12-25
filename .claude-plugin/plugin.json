@@ -1,0 +1,19 @@
+{
+  "name": "movoa-ugc-ad-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server, Agent Skill, and UGC storyboard planner for Movoa AI video generation with native sound.",
+  "author": {
+    "name": "Movoa",
+    "url": "https://movoa.ai/"
+  },
+  "homepage": "https://movoa.ai/",
+  "repository": "https://github.com/abirhasan7636/movoa-ugc-ad-mcp",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": {
+    "movoa-ugc-ad": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/src/index.mjs"]
+    }
+  }
+}
