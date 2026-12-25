@@ -1,0 +1,12 @@
+{
+  "name": "movoa-ugc-ad-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server and UGC storyboard workflow toolkit for Movoa AI video generation with sound.",
+  "mcpServers": {
+    "movoa-ugc-ad": {
+      "command": "node",
+      "args": ["${extensionPath}/src/index.mjs"]
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
