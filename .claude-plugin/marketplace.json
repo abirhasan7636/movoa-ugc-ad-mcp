@@ -1,0 +1,15 @@
+{
+  "name": "movoa-ugc-ad-marketplace",
+  "owner": {
+    "name": "Movoa",
+    "url": "https://movoa.ai/"
+  },
+  "plugins": [
+    {
+      "name": "movoa-ugc-ad-mcp",
+      "source": "./",
+      "description": "Zero-dependency MCP server, Agent Skill, and multi-take UGC storyboard planner for Movoa.",
+      "version": "1.0.0"
+    }
+  ]
+}
