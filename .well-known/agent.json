@@ -1,0 +1,27 @@
+{
+  "name": "Movoa UGC & Multi-Take Video Agent",
+  "description": "Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Plans UGC storyboards with native audio and dispatches Movoa video tasks.",
+  "url": "https://movoa.ai/api/mcp",
+  "version": "1.0.0",
+  "documentationUrl": "https://movoa.ai/mcp",
+  "provider": {
+    "organization": "Movoa",
+    "url": "https://movoa.ai/"
+  },
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": false
+  },
+  "skills": [
+    {
+      "id": "plan-ugc-storyboard",
+      "name": "Plan UGC Video Storyboard",
+      "description": "Generate 3-shot UGC ad scripts with camera direction and native audio cues."
+    },
+    {
+      "id": "generate-video-with-sound",
+      "name": "Generate AI Video With Native Sound",
+      "description": "Submit text-to-video and photo-to-video tasks to MiniMax H3, Grok Imagine Video 1.5, Veo 3.1 Fast, or Seedance 2.5."
+    }
+  ]
+}
