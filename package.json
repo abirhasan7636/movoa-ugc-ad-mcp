@@ -1,0 +1,35 @@
+{
+  "name": "movoa-ugc-ad-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server, Agent Skill, and UGC video storyboard toolkit for Movoa AI video generation with native sound.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "movoa-ugc-ad-mcp": "./src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test test/server.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "ai-video",
+    "ugc-video",
+    "storyboard",
+    "movoa",
+    "minimax-h3",
+    "grok-imagine-video",
+    "claude-skill",
+    "gemini-cli-extension"
+  ],
+  "license": "MIT",
+  "homepage": "https://movoa.ai/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abirhasan7636/movoa-ugc-ad-mcp.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
